@@ -1,0 +1,22 @@
+{
+  "linkedin_credentials": {
+    "email": "your_email@example.com",
+    "password": "your_password"
+  },
+  "message_templates": {
+    "connection_request": "Hi {name}, I'm impressed by your work at {company}. Would love to connect!",
+    "community_invite": "Hi {name}, we have an amazing community of {company} professionals. Interested in joining?",
+    "page_follow": "Hi {name}, our page shares valuable insights for {company} professionals. Check it out!",
+    "custom_message": "Hi {name}, I noticed your expertise in {title} at {company}. Would love to connect!"
+  },
+  "delays": {
+    "min_delay": 45,
+    "max_delay": 120
+  },
+  "max_profiles_per_session": 25,
+  "additional_settings": {
+    "retry_failed": true,
+    "max_retries": 3,
+    "save_screenshots": false
+  }
+}

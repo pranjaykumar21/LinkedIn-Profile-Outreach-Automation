@@ -1,0 +1,16 @@
+{
+  "linkedin_credentials": {
+    "email": "your_email@example.com",
+    "password": "your_password"
+  },
+  "message_templates": {
+    "connection_request": "Hi {name}, I noticed your work at {company} and would love to connect!",
+    "community_invite": "Hi {name}, I'd love to invite you to join our community of professionals. Would you be interested?",
+    "page_follow": "Hi {name}, I think you'd find value in our page content. Would you like to follow us?"
+  },
+  "delays": {
+    "min_delay": 30,
+    "max_delay": 90
+  },
+  "max_profiles_per_session": 50
+} 

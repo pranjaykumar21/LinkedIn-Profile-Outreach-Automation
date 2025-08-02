@@ -1,0 +1,16 @@
+[
+  {
+    "linkedin_url": "https://www.linkedin.com/in/john-doe-123456/",
+    "name": "John Doe",
+    "title": "Senior Software Engineer",
+    "company": "TechCorp",
+    "message_template": "connection_request"
+  },
+  {
+    "linkedin_url": "https://www.linkedin.com/in/jane-smith-789012/",
+    "name": "Jane Smith",
+    "title": "Marketing Manager",
+    "company": "InnovateInc",
+    "message_template": "community_invite"
+  }
+]
